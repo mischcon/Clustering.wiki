@@ -7,5 +7,6 @@ db {
   password = " ... "
 }
 ```
+> added example file
 
 @michael.kamm @oliver.ziegert 
