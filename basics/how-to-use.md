@@ -1,4 +1,4 @@
-# How to use:
+# How to execute tasks in the cluster?
 ## 1) Create the Clustering.jar dependency file
    * Navigate to the project root
    * Type ```sbt assembly ```, which will create the Clustering.jar dependency file in ```PROJECT_ROOT/target/scala-2.12/Clustering.jar```
