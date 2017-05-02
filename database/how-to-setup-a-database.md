@@ -15,3 +15,4 @@ db {
   password = "..."
 }
 ```
+:exclamation: Check your `host`, `port` and `database name`
