@@ -5,3 +5,13 @@ Install MariaDB Server:
 Create ```db.conf``` file in ```../src/resources``` directory. 
 
 You'll find an example file at ```../src/resources/db.conf.example```.
+
+Or just copy following code:
+```
+db {
+  url      = "jdbc:mysql://localhost:3306/clustering?zeroDateTimeBehavior=convertToNull"
+  driver   = "com.mysql.jdbc.Driver"
+  username = "..."
+  password = "..."
+}
+```
