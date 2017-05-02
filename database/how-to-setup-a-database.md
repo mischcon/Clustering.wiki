@@ -1,7 +1,0 @@
-Install MariaDB Server: 
-* [MariaDB 10.1 Series](https://downloads.mariadb.org/mariadb/10.1.22/) or 
-* [later release](https://downloads.mariadb.org/)
-
-Create ```db.conf``` file in ```../src/resources``` directory. 
-
-You'll find an example file at ```../src/resources/db.conf.example```.
