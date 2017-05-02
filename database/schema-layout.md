@@ -4,7 +4,7 @@ For every uploaded ```.jar``` file a table is created in the database.
 
 Every created table has following elements:
 
-| id | method | params | task_status | end_state | task_result | started_at | finished_at | time_spent |
+| **id** | **method** | **params** | **task_status** | **end_state** | **task_result** | **started_at** | **finished_at** | **time_spent** |
 | :-: | :-----------: |:-----------: | :-----------------: | :--------------: | :----------------: | :--------------: | :----------------: | :----------------: |
 | int | string | string | string | string | string | timestamp | timestamp | int |
 
