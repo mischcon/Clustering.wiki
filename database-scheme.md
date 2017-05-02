@@ -19,16 +19,16 @@ Every created table has following elements:
 * csv formatted string with following format: *'param1=1; param2=2; ...'*
 
 ### task_status
-* NOT_STARTED - initial state; task is added to the database from the ```.jar``` file
-* RUNNING - task is currently executed
-* DONE - task was executed
+* ```NOT_STARTED``` - initial state; task is added to the database from the ```.jar``` file
+* ```RUNNING``` - task is currently executed
+* ```DONE``` - task was executed
 
 ### end_state
-* null - initial state; task is added to the database from the ```.jar``` file
-* SUCCESS - task was executed successful
-* FAILURE - task failed due to an assertion error
-* ABANDONED - task was not executed due to depedency failure^1
-* ERROR - task failed due to unexpected behaviour
+* ```null``` - initial state; task is added to the database from the ```.jar``` file
+* ```SUCCESS``` - task was executed successful
+* ```FAILURE``` - task failed due to an assertion error
+* ```ABANDONED``` - task was not executed due to depedency failure^1
+* ```ERROR``` - task failed due to unexpected behaviour
 
 ### task_result
 * output of the task during / after the execution
@@ -43,4 +43,4 @@ Every created table has following elements:
 * how long was the execution of the task
 * ```finished_at - started_at``` in sec
 
-^1 If any grouped task fails during the execution then the task which depends on successful execution of this grouped task won't be executed and its end state will be set to ABANDONED
+^1 If any grouped task fails during the execution then the task which depends on successful execution of this grouped task won't be executed and its end state will be set to ```ABANDONED```.
