@@ -26,7 +26,7 @@ The basic idea of this cluster is to provide a scalable and distributed environm
 Simply add a class that implements the ```vm.VmEnvironment``` interface and implements its ```public VagrantEnvironmentConfig createEnvironment()```-method. For further details about what can be configured please see the example file (TODO)
 
 ## 5) Create a TaskJar.jar file
-Depending on what IDE you are using there are several possibilities to achieve this goal. Please use [Google](www.google.com) for further information.
+Depending on what IDE you are using there are several possibilities to achieve this goal. Please use [Google](http://www.google.com) for further information.
 Note: there is no need to include the Clustering.jar dependency in the final TaskJar.jar file!
 
 ## 6) Upload the TaskJar.jar file to the Cluster
