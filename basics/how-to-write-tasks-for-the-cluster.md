@@ -1,5 +1,3 @@
-# How to write tasks for the cluster
-
 ## Do I need to implement an interface or inherit from a class in order to execute my task on a cluster?
 Yes. The class which contains your task(s) has to implement the `ClusteringTask` interface.
 ___
