@@ -29,10 +29,10 @@ public class AwesomeTasks implements ClusteringTask {
 }
 ```
 
-## What about tests? Does the cluster handle the JUnit test methods?
+## What about tests? Does the cluster handle JUnit test methods?
 Yes it does. The cluster detects JUnit test methods by its annotation `@Test`. Then it will be executed with an `JUnitRunner`.
 
-## What about other java testing frameworks like *Arquillian*, *TestNG* etc.?
+## What about other Java testing frameworks like *Arquillian*, *TestNG* etc.?
 Currently the cluster only supports JUnit.
 
 
