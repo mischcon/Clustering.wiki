@@ -1,16 +1,16 @@
-#### Do I need to implement an interface or inherit from a class in order to execute my task on a cluster?
+## Do I need to implement an interface or inherit from a class in order to execute my task on a cluster?
 Yes. The class which contains your task(s) has to implement the `ClusteringTask` interface.
 
-#### Why do I need `ClusteringTask` interface?
+## Why do I need `ClusteringTask` interface?
 The communication between 
 
 `Java` <-----> `Scala` <-----> `VM` <-----> `Internet`
 
 happens with help of this interface, which contains a `ProxyRequest` object.
 
-#### How do I send requests and receive responses within a task?
+## How do I send requests and receive responses within a task?
 That's what the `ProxyRequest` is for. Make sure you have implemented the `ClusteringTask` interface. Then you can call `request` within your task.
-Currently we have only implemented request & response models for RESTful web services, but feel free to add your own implementation. 
+Currently there is only one implementation (request & response models) for RESTful web services, but feel free to add your own implementation. 
 
 Following example will show you how to send a REST request to any REST API and receive response from it. Therefore you'll find two container classes: `RestApiRequest` and `RestApiResponse` in the `Clustering.jar`.
 ```java
@@ -28,6 +28,12 @@ public class AwesomeTasks implements ClusteringTask {
 
 }
 ```
+
+## What about tests? Does the cluster handle the JUnit test methods?
+Yes it does. The cluster detects JUnit test methods by its annotation `@Test`. Then it will be executed with an `JUnitRunner`.
+
+## What about other java testing frameworks like *Arquillian*, *TestNG* etc.?
+Currently the cluster only supports JUnit.
 
 
 
