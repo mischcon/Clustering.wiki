@@ -10,7 +10,7 @@ happens with help of this interface, which contains a `ProxyRequest` object.
 
 ## How do I send requests and receive responses within a task?
 That's what the `ProxyRequest` is for. Make sure you have implemented the `ClusteringTask` interface. Then you can call `request` within your task.
-Currently there is only one implementation (request & response models) for RESTful web services, but feel free to add your own implementation. 
+Currently there is one implementation (request & response models) for RESTful web services available, but feel free to add your own implementation. 
 
 Following example will show you how to send a REST request to any REST API and receive response from it. Therefore you'll find two container classes: `RestApiRequest` and `RestApiResponse` in the `Clustering.jar`.
 ```java
