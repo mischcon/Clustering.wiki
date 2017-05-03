@@ -21,7 +21,8 @@ public class AwesomeTasks implements ClusteringTask {
         RestApiRequest req = new RestApiRequest(RequestMethod.POST, "url_to_your_rest_api");
         req.addHeader("Content-Type", "application/json");
         JsonObject json = new JsonObject();
-        json.addProperty("method", "post");
+        json.addProperty("id", "42");
+        json.addProperty("name", "John Doe");
         req.setBody(json);
         RestApiResponse res = (RestApiResponse) request.getResponse(req);
     }
