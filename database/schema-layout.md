@@ -31,7 +31,8 @@ Every created table has following elements:
 * ```ERROR``` - task execution failed due to unexpected behaviour
 
 ### task_result
-* output of the task during / after the execution
+* none if successful or 
+* exception message if failed
 
 ### started_at
 * task execution started at (`YYYY-MM-DD HH:mm:ss`)
