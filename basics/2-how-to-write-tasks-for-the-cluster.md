@@ -36,7 +36,6 @@ public class AwesomeTests implements ClusteringTask {
         RestApiResponse res = (RestApiResponse) request.getResponse(req);
         Assert.assertEquals(res.getStatusText(), "HTTP/1.1 201 OK");
     }
-
 }
 ```
 -----
