@@ -8,7 +8,7 @@ Yes. The class which contains your task(s) has to implement the `ClusteringTask`
 
 The communication between 
 
-`Java` <-----> `Scala` <-----> `VM` <-----> `Internet`
+`Java` <-----> `Scala` <-----> `VM` <-----> `Internet` 🌐
 
 happens with help of this interface, which contains a `ProxyRequest` object.
 
