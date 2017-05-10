@@ -1,6 +1,6 @@
-Available @ <code>http://[ip]:8080/api</code>
+## Available @ <code>http://[ip]:8080/api</code>
   
-Endpoints:
+### Endpoints:
 * `GET /api` - landing page
   * `POST /api/upload` - .jar file upload
   * `GET /api/reporting` - reporting API; check available task sets
