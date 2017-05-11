@@ -1,5 +1,4 @@
 First of all you need to include the ```Clustering.jar``` dependency into your project.
-Read the '4 how to execute tasks in the cluster' section of the wiki for information about how to create this depedency file.
 
 ## Do I need to implement an interface or inherit from a class in order to execute my task on a cluster?
 
