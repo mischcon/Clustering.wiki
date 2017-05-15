@@ -3,7 +3,7 @@
 * [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) (OpenJDK or Oracle JDK 8)
 * [MariaDB](https://mariadb.org/) >= 10.1.0
 * [Vagrant](https://www.vagrantup.com/) >= 1.9.3
-* a hypervisor, for example [VirtualBox](https://www.virtualbox.org/)
+* a hypervisor, for example [VirtualBox](https://www.virtualbox.org/) (every hypervisor that is supported by Vagrant should work, we used VirtualBox 5.1.22)
 * sourcecode of the Cluster (if you have found this wiki than you also have found the sourcecode)
 
 ---
