@@ -1,6 +1,6 @@
 # Prerequisites
 *  [sbt](http://www.scala-sbt.org/download.html)
-* [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) (OpenJDK might work, but we used the Oracle JDK 8)
+* [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) (OpenJDK or Oracle JDK 8)
 * [MariaDB](https://mariadb.org/) >= 10.1.0
 * [Vagrant](https://www.vagrantup.com/) >= 1.9.3
 * a hypervisor, for example [VirtualBox](https://www.virtualbox.org/)
