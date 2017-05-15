@@ -17,7 +17,7 @@ db {
 :exclamation: Check your `host`, `port` and `database name`
 
 ## 3. Increase `max_connections` size
-* login into `mysql` console
+* login as `root` user into `mysql` console
 * check amount of current `max_connections` size w/ following command:
 
 ```
