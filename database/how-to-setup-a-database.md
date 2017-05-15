@@ -15,3 +15,17 @@ db {
 }
 ```
 :exclamation: Check your `host`, `port` and `database name`
+
+## 3. Increase `max_connections` size
+* login into `mysql` console
+* check amount of current `max_connections` size w/ following command:
+
+```
+MariaDB [(none)]> select @@max_connections;
+```
+* set `max_connections` to desired amount w/ following command:
+
+```
+MariaDB [(none)]> set global max_connections = 1000;
+
+```
