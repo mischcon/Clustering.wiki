@@ -6,9 +6,11 @@ Usage: Cluster [master|client] [options]
 
   --debug                  Start in debug mode
   --verbose                Verbose mode
+  -p, --port <value>       Use Port [Default: 2550]
   --help                   prints this usage text
 Command: master [options]
 run as master
+  --db <db.conf>           db config file
   -i, --input <task jar>   jar file that contains the tasks
 Command: client [options]
 run as cluster client
