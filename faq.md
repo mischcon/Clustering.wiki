@@ -26,5 +26,5 @@ A: The virtual machines are being started / provisioned one after another. You j
 A: Usually this is because the RAM is not actually *free*, but used for buffering / caching. If any application requests memory this buffering / caching region will be freed, but
 until that it looks *used*. In order to free those caches you can (depending on your OS) use the following commands:
 
-* OSX: ```sudo purge```
+* OSX: (as ```root```) ```purge```
 * \*UNIX: (as ```root```) ```for x in {1..3}; do sh -c "echo $x > /proc/sys/vm/drop_caches"; done```
