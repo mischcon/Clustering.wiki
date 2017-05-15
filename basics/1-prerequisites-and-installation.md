@@ -6,6 +6,8 @@
 * a hypervisor, for example [VirtualBox](https://www.virtualbox.org/)
 * sourcecode of the Cluster (if you have found this wiki than you also have found the sourcecode)
 
+---
+
 # Installation
 1. create a new database, which will be used by the cluster
 2. navigate to `project_root/src/main/resources`, make a copy of `db.conf.example`, rename it to `db.conf` and edit the `db.conf` to provide the data for your database^1
@@ -16,5 +18,12 @@ That's it! The cluster can now be started (read [here](basics/3-how-to-start-the
 
 ---
 
-^1 or add your `db.conf` when starting the cluster master node as parameter `--db db.conf`. 
+# Usage
+In order to run the Master you will need a [JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) and a configured [MariaDB](https://mariadb.org/).
+
+In order to run the Client you will only need a [JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+
+---
+
+^1 or add your `db.conf` when starting the cluster master node as parameter `--db db.conf`.
 Check out the *'Basic usage'* section ([How to start the cluster](basics/3-how-to-start-the-cluster)).
