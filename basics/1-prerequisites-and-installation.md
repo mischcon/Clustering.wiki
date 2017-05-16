@@ -10,7 +10,7 @@
 
 # Installation
 1. create a new database, which will be used by the cluster
-2. navigate to `project_root/src/main/resources`, make a copy of `db.conf.example`, rename it to `db.conf` and edit the `db.conf` to provide the data for your database^1
+2. follow the database install instructions found [here](internals/database/how-to-setup-a-database)
 3. navigate to the project root, type `sbt assembly` and get a cup of coffee (this may take a few minutes)
 3. navigate to `project_root/target/scala-*.*/` (where `*.*` is your Scala version) - there should be a `Clustering.jar` file
 
@@ -25,5 +25,4 @@ In order to run the Client you will only need a [JRE](http://www.oracle.com/tech
 
 ---
 
-^1 or add your `db.conf` when starting the cluster master node as parameter `--db db.conf`.
 Check out the *'Basic usage'* section ([How to start the cluster](basics/3-how-to-start-the-cluster)).

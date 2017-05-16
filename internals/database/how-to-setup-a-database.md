@@ -1,8 +1,8 @@
 ## 1.  Install MariaDB Server
-* [MariaDB 10.1 Series](https://downloads.mariadb.org/mariadb/10.1.22/) or 
+* [MariaDB 10.1 Series](https://downloads.mariadb.org/mariadb/10.1.22/) or
 * [later release](https://downloads.mariadb.org/)
 
-## 2. Create ```db.conf``` file in ```../src/resources``` directory
+## 2. Create ```db.conf``` file in ```../src/resources``` directory^1
 * You'll find an example file at ```../src/resources/db.conf.example```
 * Or just copy following code:
 
@@ -29,3 +29,4 @@ MariaDB [(none)]> select @@max_connections;
 MariaDB [(none)]> set global max_connections = 1000;
 
 ```
+^1 or add your `db.conf` when starting the cluster master node as parameter `--db db.conf`.
