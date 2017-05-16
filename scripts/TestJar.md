@@ -9,7 +9,9 @@ The script performs the following operations:
 
 ---
 # LOCATION
-The build script and its files can be found at ```PROJECT_ROOT/TestJar/create_test_jar.sh```
+The build script can be found at ```PROJECT_ROOT/scripts/create_test_jar.sh```
+
+The source files can be found at ```PROJECT_ROOT/scripts/.TestJarData/```
 
 ---
 # CONTENT
